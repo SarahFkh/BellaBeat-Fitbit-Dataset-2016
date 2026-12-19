@@ -119,11 +119,15 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 ## 5. Share
 
 ### 1. Passive Activity Tracking Outperforms Manual & Overnight Logging
+<img width="875" height="512" alt="1 Passive Activity Tracking Outperforms" src="https://github.com/user-attachments/assets/c0959fb3-8656-403a-93d5-a32fdb8adb74" />
+
 * **Daily Activity/Steps (`100%`, n = 1,373)** and **Minute METs (`97.7%`, n = 1,342)** show near-universal coverage whenever worn, demonstrating that zero-effort background sensors drive consistent habit retention.
 * **Heart Rate (`34.2%`, n = 469)** and **Sleep Logs (`29.9%`, n = 410)** appear in roughly one-third of tracked days, signaling wear-time friction (removing bulky wrist devices before bed, forgetting to re-wear, or overnight charging).
 * **Weight Logs (`7.1%`, n = 98)** and **Body Fat % (`0.3%`, n = 4)** confirm that users rarely sustain manual-entry features.
 
 ### 2. Average Calories Burned Across Step Tiers
+<img width="875" height="512" alt="avg calories burned vs steps bars" src="https://github.com/user-attachments/assets/596e72e6-589b-4b30-b50c-3dbbc050b037" />
+
 | Step Tier | Days (`n`) | Avg. Daily Calories |
 | :--- | :---: | :---: |
 | `< 5,000` steps | 480 | 1,822 |
@@ -134,27 +138,39 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 * While average calorie burn rises steadily with higher step tiers, wide `± 1 SD` error bars show substantial day-to-day variation across users—meaning step count alone does not determine energy expenditure.
 
 ### 3. Total Time in Bed vs. Time Asleep
+<img width="875" height="512" alt="3 total min vs total time in bed" src="https://github.com/user-attachments/assets/93e5da07-343b-487d-a5fd-57430d7dda7e" />
+
 * Across **`410` logged sleep nights**, most observations cluster between **`320` and `550` minutes in bed**, yielding a **`91.6%` average sleep efficiency** and an average gap of **`~39` minutes awake in bed** per night.
 * Scattered points drop further below the 100% efficiency line (restless/fragmented nights), while a few far-right points near **`950` minutes** reflect unusually long or unclosed bed sessions.
 
 ### 4. Active Step Days Reach Higher Peak Heart Rates—With Outliers
+<img width="2400" height="1500" alt="4 active days reach" src="https://github.com/user-attachments/assets/ecf11abf-3d15-49e7-8483-8c8318e93bd3" />
+
 * Across **`469` logged heart-rate days**, **`7,500+` step days (`n = 299`)** reach higher peak heart rates (median **`~145` BPM**, IQR **`~132–161` BPM**) compared to **`< 7,500` step days (`n = 170`)** (median **`~125` BPM**, IQR **`~117–133` BPM**).
 * However, under-7,500-step days still display high-BPM outliers up to **`~200` BPM**, showing that intense efforts or non-step workouts (e.g., cycling, strength training) can spike heart rate even on lower-step days.
 
 ### 5. Hourly Logging Coverage Across 35 Users
+<img width="863" height="512" alt="6 Hourly Logging Coverage Across All 35 users" src="https://github.com/user-attachments/assets/dcf3316d-b646-4f55-9198-9217f662c6db" />
+
 * Across **`46,008` logged hours**, **`31` of `35` users** maintained strong presence between **`49` and `62` distinct days** (~17 users hit the full 62-day window).
 * A small tail of **`4` users** logged far fewer days (`~29–35` days for three users; `1` day for one user), indicating early drop-off or partial participation.
 
 ### 6. Hourly Step Rhythm: Weekday Bimodal vs. Weekend Afternoon Peak
+<img width="2850" height="1650" alt="02_hourly_daytype_rhythm" src="https://github.com/user-attachments/assets/1a16adc4-237a-456d-82a5-aeefcf64413d" />
+
 * Across all `35` users, movement is near zero overnight (`00:00–04:00`) and ramps sharply starting around `05:00–06:00`.
 * **Weekdays** follow a two-part (bimodal) pattern: a midday bump around **`12:00` (`534` mean steps)**, a mid-afternoon dip around **`15:00` (`~350` steps)**, and a strong early-evening peak around **`18:00` (`598` mean steps)**.
 * **Weekends** shift toward a single daytime peak around **`14:00` (`601` mean steps)** before gradually declining into the evening.
 
 ### 7. Share of Zero-Step Hours Across 24 Hours
+<img width="2700" height="1500" alt="8 hourly_zero_step_share" src="https://github.com/user-attachments/assets/632b44af-f9cd-4164-a491-8da489c00587" />
+
 * Zero-step hours peak overnight (**`00:00–05:00`, `~62%–87%`**) and drop sharply between `06:00` and `09:00`—with weekends lagging weekdays during **`06:00–08:00`** due to later wake-ups.
 * During the core **`09:00–19:00`** daytime window, zero-step hours stay relatively low (**`~21%–37%`**), though weekends maintain slightly higher zero-step shares than weekdays from morning into late evening.
 
 ### 8. Period 1 vs. Period 2 Hourly Activity
+<img width="863" height="512" alt="9 period 1 vs period 2 hourly steps" src="https://github.com/user-attachments/assets/e039095b-e40e-4a31-9371-fcad6ce233a4" />
+
 * Comparing Period 1 (`Mar 12 – Apr 11`, `23,909` hours) with Period 2 (`Apr 12 – May 12`, `22,099` hours) shows mean hourly steps rising from **`287` to `320` steps/hr** and zero-step hours dropping **`4.7` percentage points (`46.8%` to `42.1%`)**, driven by stronger daytime and late-afternoon/early-evening movement in Period 2.
 
 ---
