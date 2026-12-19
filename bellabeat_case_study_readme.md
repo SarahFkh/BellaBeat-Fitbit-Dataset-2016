@@ -78,7 +78,7 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 * **Deduplication:** Identified and removed **24 duplicate `(Id, activity_date)` rows** registered on `2016-04-12` in both export windows, reducing the base table from `1,397` to **`1,373` unique user-day rows** (`daily_clean`) while preserving all `35` unique user IDs.
 * **Join Integrity:** Confirmed `daily_clean` maintains strictly 1 row per user per day before executing `left_join()` merges with sleep, weight, heart rate, and MET summaries.
 * **Date & Calendar Features:** Created standardized `Date`, `day_of_week` (`Mon–Sun`, ordered Monday start via `week_start = 1`), and `day_type` (`Weekday` vs. `Weekend`).
-* **Feature Engineering:**
+* **Added Columns:**
   * Calculated `sleep_efficiency` (`TotalMinutesAsleep / TotalTimeInBed`) for sleep-logged rows.
   * Aggregated heart-rate metrics to the daily level (`avg_hr`, `max_hr`) alongside minute-level intensity columns (`VeryActiveMinutes`, `SedentaryMinutes`, `vigorous_mets_mins`).
   * Created activity segmentation columns (`step_tier` / `step_category` splitting `< 7,500` vs. `7,500+` steps).
