@@ -12,7 +12,15 @@
 * **Data Source:** Fitbit Fitness Tracker Data on Kaggle (published by Mobius)
 
 ---
-
+## Contents
+1. [Introduction](#introduction)
+2. [Ask](#ask)
+3. [Prepare](#prepare)
+4. [Process](#process)
+5. [Analyze](#analyze)
+6. [Share](#share)
+7. [Act](#act)
+---
 ## Introduction
 
 I am a junior data analyst working on the marketing analyst team at **Bellabeat**, a high-tech manufacturer of health-focused products for women. Bellabeat is a successful small company with strong potential to become a larger player in the global smart device market.
