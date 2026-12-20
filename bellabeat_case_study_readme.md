@@ -42,7 +42,7 @@ This case study follows the six steps of the data analysis process: **Ask, Prepa
 
 ---
 
-## 2. Prepare
+## Prepare
 
 ### Dataset Overview & Import Decisions
 The Kaggle dataset contains **29 CSV files** split across two time windows:
@@ -75,7 +75,7 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 
 ---
 
-## 3. Process
+## Process
 
 ### Data Quality Notes
 * Covers `34–35` users with no demographic confirmation that participants are women or Bellabeat customers.
@@ -104,7 +104,7 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 
 ---
 
-## 4. Analyze
+## Analyze
 
 ### Daily Master Table (`daily_master`)
 * **Weekday vs. Weekend & Day-of-Week:** Compared weekday versus weekend activity, sedentary hours, and sleep duration, plus `Mon–Sun` variations in steps, vigorous minutes, and sedentary time.
@@ -124,7 +124,7 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 
 ---
 
-## 5. Share
+## Share
 
 ### 1. Passive Activity Tracking Outperforms Manual & Overnight Logging
 <img width="875" height="512" alt="1 Passive Activity Tracking Outperforms" src="https://github.com/user-attachments/assets/c0959fb3-8656-403a-93d5-a32fdb8adb74" />
@@ -183,7 +183,7 @@ Before combining `dailyActivity` or `ActivityHour` across both periods, fields w
 
 ---
 
-## 6. Act
+## Act
 
 ### Marketing Positioning (Bellabeat Leaf)
 * **Solve wear-time & charging friction:** Position **Bellabeat Leaf** around its lightweight, screen-free jewelry/clip form factor and long battery life (no daily charging), directly addressing why users remove traditional trackers at night.
