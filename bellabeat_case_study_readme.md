@@ -9,6 +9,7 @@
 
 * **R Script — Hourly Table Analysis:** [bellabeat_hourly_table_analysis.R](https://github.com/SarahFkh/BellaBeat-Fitbit-Dataset-2016/blob/main/bellabeat_hourly_table_analysis.R)
 * **R Script — Daily Table Analysis:** [bellabeat_daily_table_analysis.R](https://github.com/SarahFkh/BellaBeat-Fitbit-Dataset-2016/blob/main/bellabeat_daily_table_analysis.R)
+*  **Interactive Dashboard:** [Dashboard](https://bellabeat-wellness-pulse-2e01b78ee6.vercel.app)
 * **Data Source:** Fitbit Fitness Tracker Data on Kaggle (published by Mobius)
 
 ---
